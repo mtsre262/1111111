@@ -1,0 +1,5 @@
+{
+  "name": "Interactive Circuit Simulator",
+  "description": "An interactive electricity circuit simulator built with React and D3. Users can build complex series and parallel circuits, add components like resistors and meters, adjust values, and see a real-time physics-based animation of electron flow. The app provides live calculations for total resistance and current.",
+  "requestFramePermissions": []
+}
